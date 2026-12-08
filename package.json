@@ -1,0 +1,13 @@
+{
+  "version": "1.2.0",
+  "urls": [
+    ["drone_kit/__init__.py", "https://raw.githubusercontent.com/TOSSAPON-SKN2005/Project-Drone-Firmware/main/drone_kit/__init__.py"],
+    ["drone_kit/config.py", "https://raw.githubusercontent.com/TOSSAPON-SKN2005/Project-Drone-Firmware/main/drone_kit/config.py"],
+    ["drone_kit/pid.py", "https://raw.githubusercontent.com/TOSSAPON-SKN2005/Project-Drone-Firmware/main/drone_kit/pid.py"],
+    ["drone_kit/control.py", "https://raw.githubusercontent.com/TOSSAPON-SKN2005/Project-Drone-Firmware/main/drone_kit/control.py"],
+    ["drone_kit/safety.py", "https://raw.githubusercontent.com/TOSSAPON-SKN2005/Project-Drone-Firmware/main/drone_kit/safety.py"],
+    ["drone_kit/imu.py", "https://raw.githubusercontent.com/TOSSAPON-SKN2005/Project-Drone-Firmware/main/drone_kit/imu.py"],
+    ["drone_kit/motor_ctrl.py", "https://raw.githubusercontent.com/TOSSAPON-SKN2005/Project-Drone-Firmware/main/drone_kit/motor_ctrl.py"],
+    ["drone_kit/flight.py", "https://raw.githubusercontent.com/TOSSAPON-SKN2005/Project-Drone-Firmware/main/drone_kit/flight.py"]
+  ]
+}
